@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О проекте</title>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo"><img src="images\Picsart_25-12-15_16-58-21-071.png" alt="ЛОГО" class="logo_image"></div>
+            <div class="menu1" id="menu">
+                <a href="index.html"><button class="button1">Главная</button></a>
+                <div class="dropdown">
+                    <button class="button1" onclick="hron()">Хронология</button>
+                    <div class="dropdown-content" id="dropdown">
+                        <a href="hron1.html">До ВОВ (1917-1939)</a>
+                        <a href="hron2.html">Период ВОВ (1939-1945)</a>
+                        <a href="hron3.html">Холодная война (1946-1991)</a>
+                        <a href="hron4.html">Современные российские</a>
+                    </div>
+                </div>
+                <button class="button2">О проекте</button>
+            </div>
+            <button class="burger-btn" onclick="burger()">☰</button>
+        </div>
+    </header>
+    <div class="container">
+        <div class="block1">
+            <h1>О проекте</h1>
+            <div class="typed-container">
+                <p>Этот проект посвящён истории русского танкостроения. Здесь вы найдёте информацию о танках с 1917 года до наших дней.</p>
+                <p><span id="typed-text"></span></p>
+            </div>
+        </div>
+        
+        <div class="block2">
+            <div class="block2_1">
+                <h2>Цели проекта</h2>
+                <ul>
+                    <li>Образовательный ресурс по истории танкостроения</li>
+                    <li>Демонстрация навыков веб-разработки</li>
+                    <li>Структурированная информация о русских танках</li>
+                    <li>Использование современных веб-технологий</li>
+                </ul>
+                
+                <h2>Технологии</h2>
+                <ul>
+                    <li>HTML5 + CSS для вёрстки</li>
+                    <li>JavaScript для интерактива</li>
+                    <li>Typed.js для анимации текста</li>
+                    <li>Адаптивный дизайн</li>
+                </ul>
+            </div>
+        </div>
+        <div class="block3">
+            <h2>Статистика проекта</h2>
+            <div class="stats-box">
+                <div class="stat-item">
+                    <div class="stat-number" id="tankCount">0</div>
+                    <div class="stat-label">танков в базе</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="pageCount">0</div>
+                    <div class="stat-label">страниц</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="yearSpan">0</div>
+                    <div class="stat-label">лет истории</div>
+                </div>
+            </div>
+            <button onclick="animateStats()" class="vidbt">Показать статистику</button>
+        </div>
+        <div class="block3">
+            <h2>Автор</h2>
+            <p><strong>Ряднов Владислав</strong></p>
+            <p>Группа: 25-ИСТ-1-2</p>
+            <p>Учебный проект по веб-программированию</p>
+            <p>2025 год</p>
+        </div>
+        <div class="block3">
+            <h2>Источники информации</h2>
+            <ul class="sources-list">
+                <li><a href="https://ru.wikipedia.org" target="_blank">Википедия - свободная энциклопедия</a></li>
+                <li><a href="https://warspot.ru" target="_blank">Warspot - военно-исторический портал</a></li>
+                <li><a href="https://tankfront.ru" target="_blank">Танковый фронт - исторический сайт</a></li>
+                <li><a href="https://militaryarms.ru" target="_blank">Военное обозрение</a></li>
+                <li><a href="https://rg.ru" target="_blank">Российская газета - архивные материалы</a></li>
+            </ul>
+            <p class="disclaimer">Все материалы используются в образовательных целях. Проект не является коммерческим.</p>
+        </div>
+    </div>
+    <footer>
+        <div class="foot_block">
+            <p>Ряднов Владислав</p>
+            <p>25-ИСТ-1-2</p>
+            <p>Учебный проект • 2025</p>
+        </div>
+    </footer>
+    <script src="scr.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Танки холодной войны</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo"><img src="images\Picsart_25-12-15_16-58-21-071.png" alt="ЛОГО" class="logo_image"></div>
+            <div class="menu1" id="menu">
+                <a href="index.html"><button class="button1">Главная</button></a>
+                <div class="dropdown">
+                    <button class="button1" onclick="hron()">Хронология</button>
+                    <div class="dropdown-content" id="dropdown">
+                        <a href="hron1.html">До ВОВ (1917-1939)</a>
+                        <a href="hron2.html">Период ВОВ (1939-1945)</a>
+                        <a href="hron3.html">Холодная война (1946-1991)</a>
+                        <a href="hron4.html">Современные российские</a>
+                    </div>
+                </div>
+                <form action="oproekte.html"><button class="button1">О проекте</button></form>
+            </div>
+            <button class="burger-btn" onclick="burger()">☰</button>
+        </div>
+    </header>
+    <div class="container">
+        <div class="block1">
+            <h1>Танки периода холодной войны (1946-1991)</h1>
+            <p>Эпоха противостояния двух сверхдержав, гонки вооружений и технологических прорывов в танкостроении.</p>
+            
+            <div class="chrono-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Название танка</th>
+                            <th>Год создания</th>
+                            <th>Особенности</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Т-54</td><td>1946</td><td>Первый послевоенный средний</td></tr>
+                        <tr><td>Т-55</td><td>1958</td><td>Модернизация Т-54</td></tr>
+                        <tr><td>Т-62</td><td>1961</td><td>Первый с гладкоствольной пушкой</td></tr>
+                        <tr><td>Т-64</td><td>1963</td><td>Первый основной боевой танк</td></tr>
+                        <tr><td>Т-72</td><td>1973</td><td>Самый массовый ОБТ</td></tr>
+                        <tr><td>Т-80</td><td>1976</td><td>Первый с газотурбинным двигателем</td></tr>
+                        <tr><td>Т-64Б</td><td>1976</td><td>С системой управляемого вооружения</td></tr>
+                        <tr><td>Т-72Б</td><td>1985</td><td>С динамической защитой</td></tr>
+                        <tr><td>Т-80У</td><td>1985</td><td>Усовершенствованный Т-80</td></tr>
+                        <tr><td>Т-90</td><td>1992</td><td>Последний советский танк</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Поиск статей по названию..." onkeyup="searchArticles()">
+            </div>
+        </div>
+        
+        <div class="articles-container">
+            <div class="article-block" data-title="Т-54">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-54 - первый послевоенный</h2>
+                        <p>Советский средний танк. Принят на вооружение в 1946 году. Улучшенная версия Т-44 с новой 100-мм пушкой Д-10Т. Новая полусферическая башня с улучшенной защитой. Бронирование 100 мм в лобовой части. Двигатель В-54 мощностью 520 л.с. Скорость до 50 км/ч. Экипаж 4 человека. Стал основным танком стран Варшавского договора. Всего выпущено около 50000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-54_NPA_Dresden.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-55">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-55 - атомный вариант</h2>
+                        <p>Модернизация Т-54. Принят на вооружение в 1958 году. Главное новшество - система противоатомной защиты (ПАЗ). Новый двигатель В-55 мощностью 580 л.с. Усиленное бронирование днища. Установлен стабилизатор вооружения. Увеличен боекомплект. С 1962 года - ночной прицел. Экспортировался в 40 стран. Участвовал во множестве локальных конфликтов. Выпущено около 30000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Tanks,_Trucks_and_Firepower_Show_2023_20230826_100917_(53156817612).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-62">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-62 - гладкоствольная пушка</h2>
+                        <p>Советский средний танк. Принят на вооружение в 1961 году. Первый в мире серийный танк с гладкоствольной пушкой - 115-мм У-5ТС "Молот". Удлинённый вариант корпуса Т-55. Механизм выброса поддонов. Бронирование 100-242 мм. Двигатель В-55В мощностью 580 л.с. Экипаж 4 человека. Применялся в арабо-израильских войнах. Всего выпущено около 20000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Victory_park_(Kazan)_(262-17).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-64">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-64 - революционный ОБТ</h2>
+                        <p>Первый в мире основной боевой танк. Принят на вооружение в 1963 году. Революционные новшества: автомат заряжания (экипаж 3 человека), комбинированная броня, опорные катки малого диаметра. Вооружение: 115-мм гладкоствольная пушка (позже 125-мм). Двигатель 5ТДФ мощностью 700 л.с. Сложный и дорогой в производстве. Всего выпущено около 8000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Парк_Победы_в_Саратове_39.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-72">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-72 "Урал" - самый массовый</h2>
+                        <p>Самый массовый основной боевой танк второго поколения. Принят на вооружение в 1973 году. Создан как упрощённый и дешёвый вариант Т-64А для массового производства. Вооружение: 125-мм гладкоствольная пушка 2А46 с автоматом заряжания. Двигатель В-46 мощностью 780 л.с. Бронирование комбинированное. Экспортировался в 40 стран. Всего выпущено около 30000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/ParkPatriot2015part2-19.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-80">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-80 - газотурбинный двигатель</h2>
+                        <p>Первый в мире серийный танк с газотурбинным двигателем. Принят на вооружение в 1976 году. Развитие Т-64. Двигатель ГТД-1000Т мощностью 1000 л.с. Скорость до 70 км/ч. Вооружение: 125-мм пушка 2А46-1. Комбинированная броня, динамическая защита. Высокая стоимость эксплуатации. Модификации: Т-80Б, Т-80У, Т-80УД (с дизелем). Всего выпущено около 5000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Russian_T-80BV.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-64Б">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-64Б - управляемые ракеты</h2>
+                        <p>Модернизация Т-64А. Принят на вооружение в 1976 году. Основное новшество - комплекс управляемого вооружения 9К112 "Кобра". Танк может стрелять управляемыми ракетами на дальность до 4000 м. Усиленная броневая защита. Система управления огнём 1А33. Двигатель 5ТДФ мощностью 700 л.с. Стоил в 3 раза дороже Т-72. Состоял на вооружении элитных частей.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-64B1_-_Patriot_Museum,_Kubinka_(38415818576).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-72Б">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-72Б - динамическая защита</h2>
+                        <p>Глубокая модернизация Т-72. Принят на вооружение в 1985 году. Установлена динамическая защита "Контакт-1". Комплекс управляемого вооружения 9К120 "Свирь". Новая система управления огнём 1А40-1. Усиленная броня (включая навесную). Двигатель В-84 мощностью 840 л.с. Экспортный вариант - Т-72С. Составляет основу танкового парка России.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Т-72А,_Историко-культурный_комплекс_«Линия_Сталина».jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-80У">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-80У - усовершенствованный</h2>
+                        <p>Глубокая модернизация Т-80. Принят на вооружение в 1985 году. Двигатель ГТД-1250 мощностью 1250 л.с. Комплекс управляемого вооружения 9К119 "Рефлекс". Динамическая защита "Контакт-5". Система управления огнём 1А45 "Иртыш". Способен стрелять управляемыми ракетами в движении. Считался лучшим советским танком до распада СССР.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-80U_(9).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-90">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-90 "Владимир" - последний советский</h2>
+                        <p>Последний танк, разработанный в СССР (принят в 1992 году). Глубокая модернизация Т-72Б. Комплекс оптико-электронного подавления "Штора-1". Динамическая защита "Контакт-5". Комплекс управляемого вооружения 9К119 "Рефлекс". Двигатель В-84МС мощностью 840 л.с. Экспортный успех (Индия, Алжир). В 2005 году принята модификация Т-90А с новой сварной башней.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/330px-Танк_Т-90.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="foot_block">
+            <p>Ряднов Владислав</p>
+            <p>25-ИСТ-1-2</p>
+            <p>Учебный проект • 2025</p>
+        </div>
+    </footer>
+    
+    <script src="scr.js"></script>
+</body>
+</html>

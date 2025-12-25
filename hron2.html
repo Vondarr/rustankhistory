@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Танки ВОВ</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo"><img src="images\Picsart_25-12-15_16-58-21-071.png" alt="ЛОГО" class="logo_image"></div>
+            <div class="menu1" id="menu">
+                <a href="index.html"><button class="button1">Главная</button></a>
+                <div class="dropdown">
+                    <button class="button1" onclick="hron()">Хронология</button>
+                    <div class="dropdown-content" id="dropdown">
+                        <a href="hron1.html">До ВОВ (1917-1939)</a>
+                        <a href="hron2.html">Период ВОВ (1939-1945)</a>
+                        <a href="hron3.html">Холодная война (1946-1991)</a>
+                        <a href="hron4.html">Современные российские</a>
+                    </div>
+                </div>
+                <form action="oproekte.html"><button class="button1">О проекте</button></form>
+            </div>
+            <button class="burger-btn" onclick="burger()">☰</button>
+        </div>
+    </header>
+    <div class="container">
+        <div class="block1">
+            <h1>Танки периода Великой Отечественной войны (1939-1945)</h1>
+            <p>Танки, определившие исход крупнейшего вооружённого конфликта в истории человечества. От первых сражений до штурма Берлина.</p>
+            
+            <div class="chrono-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Название танка</th>
+                            <th>Год создания</th>
+                            <th>Особенности</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Т-34 обр. 1940</td><td>1940</td><td>Легендарный средний танк</td></tr>
+                        <tr><td>КВ-1</td><td>1939</td><td>Тяжёлый танк прорыва</td></tr>
+                        <tr><td>Т-34-76</td><td>1941</td><td>Упрощённая версия Т-34</td></tr>
+                        <tr><td>КВ-2</td><td>1940</td><td>Тяжёлый с 152-мм гаубицей</td></tr>
+                        <tr><td>Т-60</td><td>1941</td><td>Лёгкий танк</td></tr>
+                        <tr><td>Т-70</td><td>1942</td><td>Улучшенный лёгкий танк</td></tr>
+                        <tr><td>ИС-1</td><td>1943</td><td>Тяжёлый танк нового поколения</td></tr>
+                        <tr><td>Т-34-85</td><td>1944</td><td>Т-34 с новой башней и 85-мм пушкой</td></tr>
+                        <tr><td>ИС-2</td><td>1943</td><td>Самый мощный советский тяжёлый танк</td></tr>
+                        <tr><td>ИС-3</td><td>1945</td><td>Послевоенный тяжёлый танк</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Поиск статей по названию..." onkeyup="searchArticles()">
+            </div>
+        </div>
+        
+        <div class="articles-container">
+            <div class="article-block" data-title="Т-34 обр. 1940">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-34 обр. 1940 - начало легенды</h2>
+                        <p>Первая серийная модификация легендарного танка. Вооружение: 76-мм пушка Л-11, два пулемёта ДТ. Экипаж 4 человека. Броня 45 мм под рациональными углами наклона. Дизельный двигатель В-2-34 мощностью 500 л.с. Производился на Харьковском заводе №183. В 1940 году выпущено всего 117 единиц, но именно эта модель показала превосходство над немецкими танками в начальный период войны.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/330px-T-34_prototypes.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="КВ-1">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>КВ-1 - "Клим Ворошилов"</h2>
+                        <p>Советский тяжёлый танк. Назван в честь героя Гражданской войны К.Е. Ворошилова. Принят на вооружение в 1939 году. Броня 75-95 мм делала его практически неуязвимым для немецких противотанковых орудий в 1941 году. Вооружение: 76-мм пушка ЗИС-5, 3 пулемёта ДТ. Главный недостаток - низкая надёжность и малая скорость (35 км/ч). Всего выпущено около 4500 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/KV-1.JPG" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-34-76">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-34-76 - основная версия</h2>
+                        <p>Упрощённая и удешевлённая версия для массового производства. Выпускалась с 1941 года. Основное вооружение - 76-мм пушка Ф-34. Упрощённая башня, сварная или литая. В 1942 году появилась "шестигранная" башня. Всего выпущено около 35000 единиц. Несмотря на тесноту в башне (командир выполнял функции наводчика), танк стал основой танковых войск РККА в 1941-1943 годах.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-34_model_1941_in_Kubinka_Tank_Museum.JPG" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="КВ-2">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>КВ-2 - "Дредноут"</h2>
+                        <p>Тяжёлый штурмовой танк с 152-мм гаубицей М-10Т в огромной башне. Создан для разрушения долговременных укреплений. Принят на вооружение в 1940 году. Экипаж 6 человек. Масса 52 тонны. Низкая скорострельность (2 выстрела в минуту) и проблемы с трансмиссией. В 1941 году несколько КВ-2 в одиночку сдерживали немецкие колонны. Всего выпущено около 330 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Кв-2_1.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-60">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-60 - лёгкий разведчик</h2>
+                        <p>Советский лёгкий танк. Создан в 1941 году как замена плавающему Т-40. Вооружение: 20-мм пушка ТНШ и пулемёт ДТ. Бронирование 15-25 мм. Двигатель ГАЗ-202 мощностью 70 л.с. Скорость до 45 км/ч. Масса 5,8 тонн. Выпускался на автозаводах, использовал автомобильные агрегаты. Всего выпущено около 6000 единиц. Применялся для разведки и поддержки пехоты.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Танк_Т-60.JPG" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-70">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-70 - улучшенный лёгкий</h2>
+                        <p>Улучшенная версия Т-60. Принят на вооружение в 1942 году. Вооружение: 45-мм пушка 20К. Усиленная до 45 мм лобовая броня. Два двигателя ГАЗ-202 общей мощностью 140 л.с. Экипаж 2 человека. Всего выпущено около 8200 единиц. В 1943 году появился Т-70А с усиленной ходовой частью. Т-70 стал последним советским лёгким танком военного времени.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-70,_technical_museum,_Togliatti-1.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="ИС-1">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>ИС-1 - "Иосиф Сталин"</h2>
+                        <p>Советский тяжёлый танк. Принят на вооружение в 1943 году. Создан для замены КВ. Вооружение: 85-мм пушка Д-5Т. Броня 120 мм в лобовой проекции. Двигатель В-2ИС мощностью 520 л.с. Скорость до 37 км/ч. Экипаж 4 человека. Масса 44 тонны. Стал переходной моделью от КВ к ИС-2. Всего выпущено около 130 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/IS_1_prototyp.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-34-85">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-34-85 - ответ "Тиграм"</h2>
+                        <p>Глубокая модернизация Т-34 с новой трёхместной башней и 85-мм пушкой ЗИС-С-53. Принят на вооружение в январе 1944 года. Экипаж увеличен до 5 человек (появился отдельный командир). Броня башни 90 мм. Сохранил все достоинства Т-34: подвижность, надёжность, технологичность. Стал основным советским танком завершающего периода войны. Выпущено около 35000 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Army2016demo-161.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="ИС-2">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>ИС-2 - тяжеловес Красной Армии</h2>
+                        <p>Самый мощный советский тяжёлый танк войны. Принят на вооружение в 1943 году. Вооружение: 122-мм пушка Д-25Т, способная поражать любые немецкие танки. Броня 120-160 мм. Экипаж 4 человека. Масса 46 тонн. Низкая скорострельность (2-3 выстрела в минуту) компенсировалась мощью снаряда. Участвовал в штурме Берлина. Всего выпущено около 3800 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/TankBiathlon2016opening-10.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="ИС-3">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>ИС-3 - послевоенный тяжёлый</h2>
+                        <p>Советский тяжёлый танк, разработанный в конце войны, но не успевший принять в ней участие. Показан на Параде Победы в Берлине 7 сентября 1945 года. Новаторская "щучеобразная" форма лобовой брони обеспечивала высочайшую защищённость. Вооружение: 122-мм пушка Д-25Т. Экипаж 4 человека. Масса 46,5 тонн. Стал эталоном послевоенного тяжёлого танка.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/ИС-3_Хабаровск_парад_9_мая_2015_года.JPG" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="foot_block">
+            <p>Ряднов Владислав</p>
+            <p>25-ИСТ-1-2</p>
+            <p>Учебный проект • 2025</p>
+        </div>
+    </footer>
+    
+    <script src="scr.js"></script>
+</body>
+</html>

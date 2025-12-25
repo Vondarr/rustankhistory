@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Современные танки России</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo"><img src="images\Picsart_25-12-15_16-58-21-071.png" alt="ЛОГО" class="logo_image"></div>
+            <div class="menu1" id="menu">
+                <a href="index.html"><button class="button1">Главная</button></a>
+                <div class="dropdown">
+                    <button class="button1" onclick="hron()">Хронология</button>
+                    <div class="dropdown-content" id="dropdown">
+                        <a href="hron1.html">До ВОВ (1917-1939)</a>
+                        <a href="hron2.html">Период ВОВ (1939-1945)</a>
+                        <a href="hron3.html">Холодная война (1946-1991)</a>
+                        <a href="hron4.html">Современные российские</a>
+                    </div>
+                </div>
+                <form action="oproekte.html"><button class="button1">О проекте</button></form>
+            </div>
+            <button class="burger-btn" onclick="burger()">☰</button>
+        </div>
+    </header>
+    <div class="container">
+        <div class="block1">
+            <h1>Современные российские танки (1991-настоящее время)</h1>
+            <p>Танки Российской Федерации, сочетающие лучшие традиции советской школы с новейшими технологиями.</p>
+            
+            <div class="chrono-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Название танка</th>
+                            <th>Год создания</th>
+                            <th>Особенности</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Т-90 "Владимир"</td><td>1992</td><td>Экспортный успех</td></tr>
+                        <tr><td>Т-90А</td><td>2004</td><td>Модернизированный Т-90</td></tr>
+                        <tr><td>Т-90С "Бхишма"</td><td>2006</td><td>Экспортная версия для Индии</td></tr>
+                        <tr><td>Т-90МС "Тагил"</td><td>2011</td><td>Глубокая модернизация</td></tr>
+                        <tr><td>Т-95 (объект 195)</td><td>2000</td><td>Опытный танк</td></tr>
+                        <tr><td>Т-14 "Армата"</td><td>2015</td><td>Танк нового поколения</td></tr>
+                        <tr><td>Т-15</td><td>2015</td><td>Тяжёлая БМП на платформе "Армата"</td></tr>
+                        <tr><td>Т-90М "Прорыв"</td><td>2019</td><td>Последняя модификация Т-90</td></tr>
+                        <tr><td>Т-80БВМ</td><td>2017</td><td>Модернизация Т-80БВ</td></tr>
+                        <tr><td>Т-72Б3</td><td>2011</td><td>Модернизация Т-72</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Поиск статей по названию..." onkeyup="searchArticles()">
+            </div>
+        </div>
+        
+        <div class="articles-container">
+            <div class="article-block" data-title="Т-90 'Владимир'">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-90 "Владимир" - экспортный лидер</h2>
+                        <p>Принят на вооружение в 1992 году. Назван в честь главного конструктора Владимира Поткина. Комплекс оптико-электронного подавления "Штора-1". Динамическая защита "Контакт-5". Комплекс управляемого вооружения 9К119 "Рефлекс". Двигатель В-84МС (840 л.с.) или В-92С2 (1000 л.с.). Экспортировался в Индию (310 единиц), Алжир, Азербайджан. Основа танкового парка России в 1990-е годы.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-90S_-_Engineering_Technologies_2010.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-90А">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-90А - сварная башня</h2>
+                        <p>Модернизация Т-90. Принята в 2004 году. Новая сварная башня вместо литой. Тепловизионный прицел "Эсса". Улучшенный комплекс управления огнём. Двигатель В-92С2 мощностью 1000 л.с. Новая динамическая защита. Участвовал в военном параде 2005 года. Состоит на вооружении Российской армии. Более технологичный в производстве по сравнению с Т-90.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-90A_-_TankBiathlon2013-12.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-90С 'Бхишма'">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-90С "Бхишма" - для Индии</h2>
+                        <p>Экспортная версия для Индии. Контракт 2001 года на 310 танков. Назван в честь героя индийского эпоса Махабхарата. Климатическое исполнение для тропиков. Французские тепловизоры Catherine-FC. Система кондиционирования. Двигатель В-92С2. В 2007 году подписан контракт на лицензионное производство в Индии. Стал основным танком индийской армии.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Indian_Army_T-90.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-90МС 'Тагил'">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-90МС "Тагил" - глубокая модернизация</h2>
+                        <p>Экспортная модификация 2011 года. Новая башня с бронекассетами. Динамическая защита "Реликт". Независимый командирский прицел. Автоматическая коробка передач. Вспомогательная силовая установка. Стеллажи для боекомплекта в кормовой нише. Современная система управления огнём. Представлен на выставке REA-2011. Конкурирует с западными аналогами.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/330px-T-90SM_-_RAE2013-04.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-95">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-95 (объект 195) - нереализованный проект</h2>
+                        <p>Опытный танк нового поколения. Разработка начата в 1990-е годы. Необитаемая башня, экипаж в бронекапсуле. 152-мм гладкоствольная пушка. Новейшая динамическая защита. Активная подвеска. Проект закрыт в 2010 году в пользу "Арматы". Некоторые наработки использованы в Т-14. Стоимость разработки - около 5 млрд рублей.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <img src="images/Ob'yekt_195.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-14 'Армата'">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-14 "Армата" - танк нового поколения</h2>
+                        <p>Первый в мире серийный танк третьего поколения. Представлен в 2015 году. Необитаемая башня, экипаж в бронекапсуле. 125-мм пушка 2А82 (возможна замена на 152-мм). Динамическая защита "Малахит". Активная защита "Афганит". Радиолокационная станция с АФАР. Двигатель А-85-3А мощностью 1500 л.с. Планируется поставка 100 единиц до 2027 года.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Alabino110416-18.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-15">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-15 - тяжёлая БМП на "Армате"</h2>
+                        <p>Тяжёлая боевая машина пехоты. Представлена в 2015 году. Шасси универсальной платформы "Армата". Боевой модуль "Эпоха" с 30-мм пушкой и ПТУР. Экипаж 3 человека + 9 десантников. Защита как у основного танка. Динамическая защита. Активная защита "Афганит". Предназначена для сопровождения Т-14 в бою.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/9may2015Moscow-09_(cropped).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-90М 'Прорыв'">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-90М "Прорыв" - последняя модификация</h2>
+                        <p>Глубокая модернизация Т-90. Принята в 2019 году. Новая башня с динамической защитой "Реликт". Боевой модуль командира. Тепловизионный прицел "Калина". Двигатель В-92С2Ф мощностью 1130 л.с. Улучшенная система управления огнём. Кормовая ниша для хранения боекомплекта. Состоит на вооружении с 2020 года. Планируется модернизация 400 танков.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Zapad_2017_(Proving_Ground_Luzhsky)_02.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-80БВМ">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-80БВМ - модернизация газотурбинного</h2>
+                        <p>Модернизация Т-80БВ. Принята в 2017 году. Новый газотурбинный двигатель ГТД-1250ТФ. Динамическая защита "Реликт". Система управления огнём "Сосна-У". Комплекс управляемого вооружения "Рефлекс-М". Тепловизионный прицел. Сохраняет преимущества Т-80: высокую скорость и мощность. Планируется модернизация 300 танков.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-80BVM_(2).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-72Б3">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-72Б3 - бюджетная модернизация</h2>
+                        <p>Модернизация Т-72Б. Принята в 2011 году. Двигатель В-84-1 (840 л.с.) или В-92С2Ф (1130 л.с.). Система управления огнём "Сосна-У". Динамическая защита "Контакт-5". Цифровая баллистическая вычислительная машина. Прицел наводчика с тепловизионным каналом. Активно поступает в войска с 2013 года. Более 1500 единиц модернизировано.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Alabino05042017-40.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="foot_block">
+            <p>Ряднов Владислав</p>
+            <p>25-ИСТ-1-2</p>
+            <p>Учебный проект • 2025</p>
+        </div>
+    </footer>
+    
+    <script src="scr.js"></script>
+</body>
+</html>

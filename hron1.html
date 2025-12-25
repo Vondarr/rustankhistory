@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Танки до ВОВ</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo"><img src="images\Picsart_25-12-15_16-58-21-071.png" alt="ЛОГО" class="logo_image"></div>
+            <div class="menu1" id="menu">
+                <a href="index.html"><button class="button1">Главная</button></a>
+                <div class="dropdown">
+                    <button class="button1" onclick="hron()">Хронология</button>
+                    <div class="dropdown-content" id="dropdown">
+                        <a href="hron1.html">До ВОВ (1917-1939)</a>
+                        <a href="hron2.html">Период ВОВ (1939-1945)</a>
+                        <a href="hron3.html">Холодная война (1946-1991)</a>
+                        <a href="hron4.html">Современные российские</a>
+                    </div>
+                </div>
+                <form action="oproekte.html"><button class="button1">О проекте</button></form>
+            </div>
+            <button class="burger-btn" onclick="burger()">☰</button>
+        </div>
+    </header>
+    <div class="container">
+        <div class="block1">
+            <h1>Танки периода до Великой Отечественной войны (1917-1939)</h1>
+            <p>Ранний этап развития советского танкостроения, от первых опытов с трофейными машинами до создания собственных конструкций, заложивших основу для будущих побед.</p>
+            
+            <div class="chrono-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Название танка</th>
+                            <th>Год создания</th>
+                            <th>Особенности</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Рено FT-17 (трофейный)</td><td>1919</td><td>Первый используемый в РККА</td></tr>
+                        <tr><td>Танк М (КС)</td><td>1920</td><td>Первый советский серийный</td></tr>
+                        <tr><td>Т-18 (МС-1)</td><td>1927</td><td>Первый массовый советский</td></tr>
+                        <tr><td>Т-26</td><td>1931</td><td>На основе британского Vickers</td></tr>
+                        <tr><td>БТ-2</td><td>1931</td><td>Колёсно-гусеничный, высокая скорость</td></tr>
+                        <tr><td>Т-28</td><td>1932</td><td>Трёхбашенный, для прорыва укреплений</td></tr>
+                        <tr><td>Т-35</td><td>1933</td><td>Пятибашенный, тяжёлый</td></tr>
+                        <tr><td>БТ-5</td><td>1933</td><td>Улучшенная версия БТ-2</td></tr>
+                        <tr><td>БТ-7</td><td>1935</td><td>Совершенствование БТ-5</td></tr>
+                        <tr><td>Т-26 обр. 1939</td><td>1939</td><td>Модернизированный вариант</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Поиск статей по названию..." onkeyup="searchArticles()">
+            </div>
+        </div>
+        
+        <div class="articles-container">
+            <div class="article-block" data-title="Танк М (КС)">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Танк М (КС) - "Русский Рено"</h2>
+                        <p>Первый советский серийный танк, созданный на основе французского Renault FT-17. Производился с 1920 по 1921 год на Сормовском заводе. Всего было выпущено 15 экземпляров. Танк имел массу 7 тонн, экипаж 2 человека, вооружение - 37-мм пушка или пулемёт. Несмотря на слабое бронирование (8-16 мм) и низкую скорость (8,5 км/ч), стал важным этапом в развитии отечественного танкостроения.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/330px-Танк_«Рено-Русский».jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-18 (МС-1)">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-18 (МС-1) - первый массовый</h2>
+                        <p>Первый массовый советский танк собственной конструкции. Разработан в 1927 году. Выпускался с 1928 по 1931 год, всего произведено 959 единиц. Вооружение: 37-мм пушка Гочкиса и два 6,5-мм пулемёта Фёдорова. Бронирование: 16 мм лоб, 8 мм борт. Двигатель мощностью 35 л.с. обеспечивал скорость до 17 км/ч. Участвовал в конфликте на КВЖД в 1929 году.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T-18_(MS-1)_Light_Tank_'20_1-2'_(37521537490).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-26">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-26 - на основе Vickers</h2>
+                        <p>Советский лёгкий танк, созданный на основе британского Vickers Mk.E. Принят на вооружение в 1931 году. Самый массовый танк РККА предвоенного периода - выпущено более 11000 единиц. Двухбашенная модификация с пулемётным вооружением, позднее - однобашенная с 45-мм пушкой. Участвовал в гражданской войне в Испании, боях у озера Хасан, на Халхин-Голе и в советско-финской войне.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/ЦМ_ВОВ._Танк_Т-26_(СССР).jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="БТ-2">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>БТ-2 - быстроходный танк</h2>
+                        <p>Первый советский танк серии БТ (Быстроходный Танк). Создан на основе американского танка Кристи М.1931. Принят на вооружение в 1931 году. Главная особенность - колёсно-гусеничный движитель: на гусеницах - для бездорожья, на колёсах (после снятия гусениц) - для дорог. Скорость на колёсах до 72 км/ч. Вооружение: 37-мм пушка или пулемёт ДТ. Выпущено около 620 единиц.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/BT-2_in_the_Kubinka_Tank_Museum_02.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-28">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-28 - трёхбашенный</h2>
+                        <p>Советский трёхбашенный средний танк. Принят на вооружение в 1933 году. Предназначался для прорыва укреплённых позиций противника. Главная башня с 76,2-мм пушкой, две малые башни с пулемётами. Бронирование: 20-30 мм. Выпущено 503 единицы. Участвовал в Польском походе 1939 года и советско-финской войне, где показал уязвимость для противотанковой артиллерии.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T28_parola_1.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-35">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-35 - тяжёлый многобашенный</h2>
+                        <p>Советский тяжёлый пятибашенный танк. Единственный в мире серийный пятибашенный танк. Принят на вооружение в 1935 году. Главное орудие - 76,2-мм пушка, дополнительно две 45-мм пушки и 6-7 пулемётов. Экипаж 11 человек. Масса 50 тонн. Бронирование 20-30 мм. Выпущено 59 единиц. Символ мощи РККА 1930-х, использовался преимущественно для парадов.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/T35_7.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="БТ-5">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>БТ-5 - улучшенный БТ</h2>
+                        <p>Улучшенная версия БТ-2. Принят на вооружение в 1933 году. Главное отличие - новая башня с 45-мм пушкой 20К и спаренным пулемётом ДТ. Двигатель М-5 мощностью 400 л.с. Выпущено около 1900 единиц. Активно использовался в конфликтах конца 1930-х: гражданская война в Испании, бои на Халхин-Голе, советско-финская война. Высокая скорость (на колёсах до 72 км/ч) делала его эффективным для глубоких рейдов.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/БТсправа-ЭкспозицияВоеннойТехники.JPG.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="БТ-7">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>БТ-7 - совершенствование БТ-5</h2>
+                        <p>Дальнейшее развитие линии БТ. Принят на вооружение в 1935 году. Новая сварная башня, улучшенная ходовая часть, двигатель М-17Т мощностью 400 л.с. (на БТ-7М - дизель В-2). Вооружение: 45-мм пушка 20К. Выпущено более 5300 единиц. Участвовал во всех предвоенных конфликтах и начальном периоде Великой Отечественной войны. На базе БТ-7 создан командирский танк БТ-7А с рацией.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/BT_7_Pyshma.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Т-26 обр. 1939">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Т-26 обр. 1939 - модернизация</h2>
+                        <p>Последняя крупная модернизация Т-26. Принята в 1939 году. Новая коническая башня с наклонным бронированием, усиленная до 20 мм. Установлена подбашенная коробка с наклонными бортами. Часть танков получила дополнительную экранировку. Вооружение: 45-мм пушка 20К. Несмотря на модернизацию, танк оставался уязвимым из-за слабого бронирования и устаревшей конструкции.</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">
+                            <div class="placeholder-img"><img src="images/Легкий_танк_Т-26_образца_1939_г.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="article-block" data-title="Рено FT-17">
+                <div class="block2">
+                    <div class="block2_1">
+                        <h2>Рено FT-17 - первый в РККА</h2>
+                        <p>Французский лёгкий танк, захваченный у интервентов и белых армий в Гражданскую войну. Первый танк, использовавшийся в РККА. Компоновка с вращающейся башней стала классической для танкостроения. Вооружение: 37-мм пушка или 8-мм пулемёт. Бронирование 6-16 мм. Скорость до 7,7 км/ч. В 1920-е годы служил учебным танком, на его основе создан первый советский танк М (КС).</p>
+                    </div>
+                    <div class="block2_2">
+                        <div class="image-placeholder">                         
+                            <div class="placeholder-img"><img src="images\FT_17.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="foot_block">
+            <p>Ряднов Владислав</p>
+            <p>25-ИСТ-1-2</p>
+            <p>Учебный проект • 2025</p>
+        </div>
+    </footer>
+    
+    <script src="scr.js"></script>
+</body>
+</html>
